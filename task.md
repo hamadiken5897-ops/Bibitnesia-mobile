@@ -1,0 +1,8 @@
+- [x] Add `provider` package to `pubspec.yaml`
+- [x] Create `CartItem` model aligned with Laravel `keranjang` table
+- [x] Create `CartProvider` and `FavoritesProvider`
+- [x] Update `main.dart` with `MultiProvider`
+- [x] Build `FavoritesScreen` UI
+- [x] Build `CartScreen` UI
+- [x] Integrate Cart and Favorite functionalities into `product_detail_screen.dart`
+- [x] Integrate navigation (Drawer -> Favorites, BottomNav -> Cart)
